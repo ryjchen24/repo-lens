@@ -28,6 +28,19 @@ def iter_files(root: Path):
             continue
         if p.suffix in WANTED:
             try:
-                yield std(rel), p.read_text(encoding="utf-8")
+                yield str(rel), p.read_text(encoding="utf-8")
             except UnicodeDecodeError:
                 continue
+
+def _gh(url, params=None, max_pages=3):
+    headers = {"Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}", "Accept": "application/vnd.github+json"}
+    out = []
+    for _ in range(max_pages):
+        r = httpx.get(url, headers=headers, params=params, timeout=30)
+        r.raise_for_status()
+        out += r.json()
+        url = r.links.get("next", {}).get("url")
+        if not url:
+            break
+        params = None
+    return out
