@@ -44,3 +44,10 @@ def _gh(url, params=None, max_pages=3):
             break
         params = None
     return out
+
+#includes issues and PRs
+def fetch_issues(owner, name, max_pages=3):
+    return _gh(f"https://api.github.com/repos/{owner}/{name}/issues", {"state": "all", "per_page": 100}, max_pages)
+
+def fetch_comments(issue):
+    return _gh(issue["comments_url"], {"per_page": 100}, max_pages=1)
