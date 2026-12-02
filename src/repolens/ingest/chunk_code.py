@@ -33,3 +33,27 @@ def _walk(node, kinds, out, max_chars):
                 _walk(body, kinds, out, max_chars)
             else:
                 out.append((name_of(child), child.start_point[0] + 1, child.end_point[0] + 1, text))
+
+def chunk_lines(src, size=60, overlap=10):
+    lines, out, i = src.splitlines(), [], 0
+
+    while i < len(lines):
+        j = min(i + size, len(lines))
+        out.append((None, i + 1, j, "\n".join(lines[i:j])))
+        if j == len(lines):
+            break
+        i = j - overlap
+    return out
+
+def chunk_code(path, src, max_chars=3000):
+    """Returns [(symbol, start_line, end_line, text)]."""
+    suffix = Path(path).suffix
+    lang, kinds = LANGS[suffix]
+    root = Parser(lang).parse(src.encode()).root_node
+    out = []
+    _walk(root, kinds, out, max_chars)
+    if not out:
+        return chunk_lines(src)
+    head = src.splitlines()[:30]
+    out.insert(0, ("__header__", 1, len(head), "\n".join(head)))
+    return out
