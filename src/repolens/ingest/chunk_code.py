@@ -21,3 +21,15 @@ def name_of(node):
         node = node.child_by_field_name("definition") or node
     n = node.child_by_field_name("name")
     return n.text.decode() if n else None
+
+def _walk(node, kinds, out, max_chars):
+    for child in node.children:
+        if child.type == "export_statement":     
+            _walk(child, kinds, out, max_chars)
+        elif child.type in kinds:
+            text = child.text.decode()
+            body = child.child_by_field_name("body")
+            if len(text) > max_chars and "class" in child.type and body is not None:
+                _walk(body, kinds, out, max_chars)
+            else:
+                out.append((name_of(child), child.start_point[0] + 1, child.end_point[0] + 1, text))
