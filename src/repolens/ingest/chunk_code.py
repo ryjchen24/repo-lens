@@ -15,3 +15,9 @@ LANGS = {
     ".go":  (Language(tsgo.language()), {"function_declaration", "method_declaration", "type_declaration"}),
 }
 SUFFIXES = set(LANGS)
+
+def name_of(node):
+    if node.type == "decorated_definition":
+        node = node.child_by_field_name("definition") or node
+    n = node.child_by_field_name("name")
+    return n.text.decode() if n else None
