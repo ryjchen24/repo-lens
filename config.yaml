@@ -1,0 +1,13 @@
+embed_model: BAAI/bge-small-en-v1.5      # TODO: change vector(384) in schema.sql
+rerank_model: BAAI/bge-reranker-base
+llm_big: claude-sonnet-5-5
+llm_small: claude-haiku-5-5
+retrieval:
+  dense_k: 50
+  keyword_k: 50
+  rrf_k: 60
+  rerank_in: 30
+  final_k: 8
+  max_context_tokens: 6000
+features: { keyword: false, rerank: false, rewrite: false }   # TODO: flip AFTER retrieval and streaming updates
+refusal_threshold: null
