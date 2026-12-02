@@ -57,3 +57,19 @@ def chunk_code(path, src, max_chars=3000):
     head = src.splitlines()[:30]
     out.insert(0, ("__header__", 1, len(head), "\n".join(head)))
     return out
+
+def python_edges(path, src):
+    "Get edges for python code. Rough estimate since it matches only by name"
+    root = Parser(PY).parse(src.encode()).root_node
+    edges = []
+    def visit(n, current):
+        if n.type in ("function_definition", "class_definition"):
+            current = name_of(n) or current
+        if n.type == "call":
+            f = n.child_by_field_name("function")
+            if f is not None:
+                edges.append((path, current, f.text.decode().split(".")[-1], "call"))
+        for c in n.children:
+            visit(c, current)
+    visit(root, None)
+    return edges
