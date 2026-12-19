@@ -9,5 +9,5 @@ retrieval:
   rerank_in: 30
   final_k: 8
   max_context_tokens: 6000
-features: { keyword: false, rerank: false, rewrite: false }   # TODO: flip AFTER retrieval and streaming updates
+features: { keyword: true, rerank: true, rewrite: true }
 refusal_threshold: null
