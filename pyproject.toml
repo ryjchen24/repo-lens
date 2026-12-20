@@ -10,7 +10,7 @@ dependencies = [
   "psycopg[binary]>=3.1", "pgvector", "sentence-transformers", "anthropic",
   "tree-sitter>=0.22", "tree-sitter-python", "tree-sitter-javascript",
   "tree-sitter-typescript", "tree-sitter-go",
-  "httpx", "pyyaml", "typer", "fastapi", "uvicorn", "numpy", "python-dotenv", "pytest",
+  "httpx", "pyyaml", "typer", "fastapi", "uvicorn", "numpy", "python-dotenv", "pytest", "tqdm",
 ]
 
 [project.scripts]

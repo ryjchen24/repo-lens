@@ -21,7 +21,7 @@ def answer(question, repo_ids, cfg=None, conn=None):
     cfg, conn = cfg or load_config(), conn or connect()
     sr = search(conn, question, repo_ids, cfg)
     th = cfg.refusal_threshold
-    if th is None and sr.top_score is not None and sr.top_score < th:
+    if th is not None and sr.top_score is not None and sr.top_score < th:
         return Answer("I couldn't find this in the repo.", sr.chunks, [], sr.top_score, True)
     r = anthropic.Anthropic().messages.create(model=cfg.llm_big, max_tokens=900, system=SYSTEM,
                                                messages=_messages(question, sr.chunks))
