@@ -1,4 +1,4 @@
-embed_model: BAAI/bge-small-en-v1.5      # TODO: change vector(384) in schema.sql
+embed_model: BAAI/bge-small-en-v1.5     # TODO: change vector(384) in schema.sql
 rerank_model: BAAI/bge-reranker-base
 llm_big: claude-sonnet-5-5
 llm_small: claude-haiku-5-5
