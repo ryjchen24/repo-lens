@@ -23,15 +23,15 @@ def answer(question, repo_ids, cfg=None, conn=None):
     th = cfg.refusal_threshold
     if th is not None and sr.top_score is not None and sr.top_score < th:
         return Answer("I couldn't find this in the repo.", sr.chunks, [], sr.top_score, True)
-    r = anthropic.Anthropic().messages.create(model=cfg.llm_big, max_tokens=900, system=SYSTEM,
+    r = anthropic.Anthropic().messages.create(model=cfg.llm_big, max_tokens=5000, system=SYSTEM,
                                                messages=_messages(question, sr.chunks))
-    text = r.content[0].text
+    text = "".join(b.text for b in r.content if b.type == "text")
     return Answer(text, sr.chunks, verify(text, sr.chunks), sr.top_score)
 
 def stream_answer(question, repo_ids, cfg=None, conn=None):
     cfg, conn = cfg or load_config(), conn or connect()
     sr = search(conn, question, repo_ids, cfg)
-    with anthropic.Anthropic().messages.stream(model=cfg.llm_big, max_tokens=900, system=SYSTEM,
+    with anthropic.Anthropic().messages.stream(model=cfg.llm_big, max_tokens=5000, system=SYSTEM,
                                                messages=_messages(question, sr.chunks)) as s:
         for piece in s.text_stream:
             yield piece
