@@ -1,0 +1,1707 @@
+{
+  "summary": {
+    "n": 87,
+    "recall5": 0.764,
+    "recall10": 0.793,
+    "mrr": 0.605,
+    "p50_latency_s": 0.01
+  },
+  "per_question": [
+    {
+      "id": "click-q002",
+      "q": "Why did the version option start raising `RuntimeError` for packages like Pillow whose import name differs from the distribution name, and what changed to fix it?",
+      "expected": [
+        "CHANGES.md"
+      ],
+      "got": [
+        "tests/test_basic.py",
+        "src/click/decorators.py",
+        "tests/test_basic.py",
+        "tests/test_basic.py",
+        "CHANGES.md",
+        "tests/test_basic.py",
+        "CHANGES.md",
+        "docs/standalone-apps-nuitka.md",
+        "src/click/decorators.py"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 0.3333333333333333
+    },
+    {
+      "id": "click-q003",
+      "q": "How do I access the current Click context from anywhere in my code without passing it through every function, and what happens if no context is active?",
+      "expected": [
+        "src/click/globals.py"
+      ],
+      "got": [
+        "src/click/globals.py",
+        "src/click/globals.py",
+        "docs/commands-and-groups.md",
+        "src/click/globals.py",
+        "src/click/globals.py",
+        "src/click/decorators.py",
+        "docs/api.md",
+        "docs/complex.md",
+        "src/click/core.py",
+        "docs/advanced.md"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "click-q004",
+      "q": "How do I make Click automatically read option values from environment variables, and what name does a subcommand's option get when it's inside a group?",
+      "expected": [
+        "docs/commands-and-groups.md"
+      ],
+      "got": [
+        "docs/commands-and-groups.md",
+        "docs/prompts.md",
+        "docs/commands-and-groups.md",
+        "tests/typing/typing_group_kw_options.py",
+        "docs/options.md",
+        "docs/options.md",
+        "docs/options.md",
+        "docs/commands-and-groups.md"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "click-q006",
+      "q": "What happens if I ask Click to open a standard stream by a name other than stdin, stdout, or stderr?",
+      "expected": [
+        "src/click/utils.py"
+      ],
+      "got": [
+        "docs/testing.md",
+        "docs/utils.md",
+        "docs/utils.md",
+        "src/click/_compat.py",
+        "src/click/utils.py",
+        "docs/advanced.md",
+        "src/click/utils.py",
+        "tests/test_utils/test_open_file.py",
+        "docs/index.md",
+        "src/click/_termui_impl.py"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 0.25
+    },
+    {
+      "id": "click-q010",
+      "q": "How can I tell whether a parameter's value came from the command line, an environment variable, or the default, rather than just reading its value?",
+      "expected": [
+        "docs/commands-and-groups.md"
+      ],
+      "got": [
+        "src/click/core.py",
+        "docs/commands-and-groups.md",
+        "docs/commands-and-groups.md",
+        "docs/options.md",
+        "docs/options.md",
+        "docs/prompts.md",
+        "src/click/core.py",
+        "src/click/core.py",
+        "tests/test_defaults.py",
+        "tests/test_defaults.py"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 0.5
+    },
+    {
+      "id": "click-q011",
+      "q": "How do I tell Briefcase that my project is a command-line app instead of a GUI app in pyproject.toml?",
+      "expected": [
+        "docs/standalone-apps-briefcase.md"
+      ],
+      "got": [
+        "docs/standalone-apps-briefcase.md",
+        "docs/entry-points.md",
+        "docs/standalone-apps-briefcase.md",
+        "docs/standalone-apps-briefcase.md",
+        "docs/standalone-apps-briefcase.md",
+        "docs/standalone-apps-briefcase.md",
+        "docs/standalone-apps-briefcase.md",
+        "docs/standalone-apps-nuitka.md",
+        "CHANGES.md"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "click-q012",
+      "q": "On Windows, how does Click open Explorer with a file selected when launch() is called with locate=True?",
+      "expected": [
+        "src/click/_termui_impl.py"
+      ],
+      "got": [
+        "docs/utils.md",
+        "src/click/termui.py",
+        "examples/termui/termui.py",
+        "docs/utils.md",
+        "examples/termui/termui.py",
+        "docs/faqs.md",
+        "docs/faqs.md",
+        "docs/index.md",
+        "docs/utils.md",
+        "src/click/_termui_impl.py"
+      ],
+      "recall5": 0.0,
+      "recall10": 1.0,
+      "mrr": 0.16666666666666666
+    },
+    {
+      "id": "click-q014",
+      "q": "How can a subcommand access a value set by its parent group, such as a debug flag, when the subcommand doesn't take that option itself?",
+      "expected": [
+        "docs/commands.md"
+      ],
+      "got": [
+        "tests/test_arguments.py",
+        "docs/commands-and-groups.md",
+        "examples/completion/completion.py",
+        "tests/test_arguments.py"
+      ],
+      "recall5": 0.0,
+      "recall10": 0.0,
+      "mrr": 0.0
+    },
+    {
+      "id": "click-q015",
+      "q": "Why does Click implement its own argument parsing instead of building on `argparse` or `optparse`?",
+      "expected": [
+        "docs/why.md"
+      ],
+      "got": [
+        "docs/why.md",
+        "docs/why.md",
+        "docs/why.md",
+        "docs/why.md",
+        "CHANGES.md",
+        "docs/click-concepts.md",
+        "docs/arguments.md",
+        "docs/options.md"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "click-q016",
+      "q": "When a command has no explicit short_help, how does Click build the short description shown in a group's command list, and how are deprecated commands marked?",
+      "expected": [
+        "src/click/core.py"
+      ],
+      "got": [
+        "docs/commands-and-groups.md",
+        "src/click/core.py",
+        "docs/documentation.md",
+        "docs/extending-click.md",
+        "tests/test_commands.py",
+        "CHANGES.md",
+        "CHANGES.md",
+        "docs/commands-and-groups.md",
+        "docs/documentation.md",
+        "docs/commands-and-groups.md"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 0.5
+    },
+    {
+      "id": "click-q018",
+      "q": "How does Click suggest similar option names when a user types an unrecognized option?",
+      "expected": [
+        "src/click/exceptions.py"
+      ],
+      "got": [
+        "CHANGES.md",
+        "docs/options.md",
+        "src/click/exceptions.py",
+        "docs/advanced.md",
+        "src/click/core.py",
+        "tests/test_options.py",
+        "tests/test_options.py"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 0.3333333333333333
+    },
+    {
+      "id": "click-q019",
+      "q": "What changed in Click 6.0 regarding how `Path` handles dashes and standard streams?",
+      "expected": [
+        "CHANGES.md"
+      ],
+      "got": [
+        "CHANGES.md",
+        "tests/test_arguments.py",
+        "tests/test_utils/test_open_file.py",
+        "CHANGES.md",
+        "CHANGES.md"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "click-q022",
+      "q": "What happens to a command callback's return value when the script is run as a standalone command-line application, and when does it get passed back to the caller?",
+      "expected": [
+        "docs/commands.md"
+      ],
+      "got": [
+        "docs/commands.md",
+        "tests/test_testing.py",
+        "src/click/core.py",
+        "docs/commands.md",
+        "src/click/core.py",
+        "docs/click-concepts.md",
+        "CHANGES.md",
+        "tests/test_chain.py",
+        "docs/complex.md",
+        "src/click/core.py"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "click-q023",
+      "q": "How does Click decide which stack frame a deprecation warning should point at, so it blames user code rather than Click's internals?",
+      "expected": [
+        "src/click/core.py"
+      ],
+      "got": [
+        "src/click/core.py",
+        "src/click/__init__.py",
+        "CHANGES.md",
+        "CHANGES.md",
+        "src/click/core.py",
+        "src/click/core.py",
+        "tests/test_arguments.py",
+        "docs/why.md",
+        "docs/exceptions.md"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "click-q024",
+      "q": "How do I change which folder the complex CLI operates on, and how do I turn on verbose output?",
+      "expected": [
+        "examples/complex/complex/cli.py"
+      ],
+      "got": [
+        "examples/complex/complex/cli.py",
+        "examples/complex/complex/cli.py",
+        "examples/complex/complex/commands/cmd_status.py",
+        "examples/complex/complex/cli.py",
+        "examples/complex/complex/commands/cmd_status.py",
+        "examples/complex/complex/commands/cmd_init.py",
+        "src/click/shell_completion.py",
+        "tests/test_formatting.py",
+        "examples/complex/complex/cli.py",
+        "examples/completion/completion.py"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "click-q026",
+      "q": "How does Click turn a dashed or mixed-case argument declaration into the parameter's name?",
+      "expected": [
+        "src/click/core.py"
+      ],
+      "got": [
+        "docs/arguments.md",
+        "tests/test_arguments.py",
+        "docs/arguments.md",
+        "docs/options.md",
+        "docs/options.md",
+        "tests/test_arguments.py",
+        "tests/test_options.py",
+        "docs/documentation.md"
+      ],
+      "recall5": 0.0,
+      "recall10": 0.0,
+      "mrr": 0.0
+    },
+    {
+      "id": "click-q027",
+      "q": "How does a parameter pick its value when it's configured with several environment variables, and what happens when one of them is set to an empty string?",
+      "expected": [
+        "src/click/core.py"
+      ],
+      "got": [
+        "docs/options.md",
+        "docs/options.md",
+        "src/click/core.py",
+        "src/click/core.py",
+        "src/click/core.py",
+        "docs/options.md",
+        "CHANGES.md",
+        "docs/commands.md",
+        "docs/commands-and-groups.md"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 0.5
+    },
+    {
+      "id": "click-q028",
+      "q": "Why does tab completion for a `--src` path parameter show only the last component of each candidate, while a custom completer on `--dest` shows the full values?",
+      "expected": [
+        "docs/faqs.md"
+      ],
+      "got": [
+        "docs/faqs.md",
+        "CHANGES.md",
+        "docs/faqs.md",
+        "CHANGES.md",
+        "docs/shell-completion.md",
+        "src/click/shell_completion.py",
+        "docs/shell-completion.md"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "click-q030",
+      "q": "Why does my processor function fail to read a file opened with the file type argument, and how should I open it instead?",
+      "expected": [
+        "docs/commands.md"
+      ],
+      "got": [
+        "tests/test_utils/test_open_file.py",
+        "src/click/_compat.py",
+        "tests/test_utils/test_open_file.py",
+        "CHANGES.md",
+        "src/click/exceptions.py",
+        "src/click/utils.py",
+        "tests/test_utils/test_open_file.py",
+        "tests/test_types/test_Path.py",
+        "tests/test_types/test_Path.py"
+      ],
+      "recall5": 0.0,
+      "recall10": 0.0,
+      "mrr": 0.0
+    },
+    {
+      "id": "click-q032",
+      "q": "How does the progress bar decide when to actually redraw, and what happens to steps that don't yet meet that threshold?",
+      "expected": [
+        "src/click/_termui_impl.py"
+      ],
+      "got": [],
+      "recall5": 0.0,
+      "recall10": 0.0,
+      "mrr": 0.0
+    },
+    {
+      "id": "click-q034",
+      "q": "What should I use now that click.get_terminal_size has been removed?",
+      "expected": [
+        "CHANGES.md"
+      ],
+      "got": [
+        "CHANGES.md",
+        "CHANGES.md",
+        "CHANGES.md",
+        "CHANGES.md",
+        "CHANGES.md",
+        "CHANGES.md",
+        "src/click/__init__.py",
+        "docs/documentation.md",
+        "CHANGES.md"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "click-q035",
+      "q": "When click.edit() is used with require_save, how does it detect that the user closed the editor without saving?",
+      "expected": [
+        "src/click/_termui_impl.py"
+      ],
+      "got": [
+        "docs/utils.md",
+        "docs/faqs.md",
+        "src/click/termui.py",
+        "src/click/_termui_impl.py",
+        "CHANGES.md",
+        "docs/faqs.md"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 0.25
+    },
+    {
+      "id": "click-q036",
+      "q": "If I register a subcommand from a function named my_command, what name does it get on the command line?",
+      "expected": [
+        "src/click/decorators.py"
+      ],
+      "got": [
+        "src/click/core.py",
+        "docs/commands-and-groups.md",
+        "src/click/core.py",
+        "src/click/decorators.py",
+        "src/click/core.py",
+        "docs/commands-and-groups.md",
+        "tests/test_commands.py",
+        "tests/test_arguments.py",
+        "docs/quickstart.md",
+        "docs/testing.md"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 0.3333333333333333
+    },
+    {
+      "id": "click-q038",
+      "q": "Which third-party extension adds option groups, constraints, and command aliases on top of Click?",
+      "expected": [
+        "docs/contrib.md"
+      ],
+      "got": [
+        "docs/extending-click.md",
+        "docs/extending-click.md",
+        "docs/contrib.md",
+        "CHANGES.md",
+        "CHANGES.md",
+        "CHANGES.md",
+        "docs/options.md",
+        "CHANGES.md",
+        "docs/extending-click.md",
+        "docs/documentation.md"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 0.5
+    },
+    {
+      "id": "click-q039",
+      "q": "How can I raise an error for an invalid option value so that Click automatically shows which parameter caused it?",
+      "expected": [
+        "src/click/exceptions.py"
+      ],
+      "got": [
+        "src/click/types.py",
+        "src/click/types.py",
+        "examples/validation/validation.py",
+        "src/click/exceptions.py",
+        "docs/advanced.md",
+        "tests/test_options.py",
+        "src/click/exceptions.py",
+        "CHANGES.md"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 0.3333333333333333
+    },
+    {
+      "id": "click-q040",
+      "q": "How do I make @click.argument use my own Argument subclass instead of the default class?",
+      "expected": [
+        "src/click/decorators.py"
+      ],
+      "got": [
+        "docs/arguments.md",
+        "docs/options.md",
+        "src/click/core.py",
+        "src/click/core.py",
+        "docs/options.md",
+        "tests/test_options.py",
+        "docs/arguments.md",
+        "src/click/exceptions.py",
+        "tests/test_basic.py"
+      ],
+      "recall5": 0.0,
+      "recall10": 0.0,
+      "mrr": 0.0
+    },
+    {
+      "id": "click-h01",
+      "q": "When a command raises a UsageError in standalone mode, how does Click show the error and decide the process exit code?",
+      "expected": [
+        "src/click/exceptions.py",
+        "src/click/core.py"
+      ],
+      "got": [
+        "docs/exceptions.md",
+        "tests/test_commands.py",
+        "docs/exceptions.md",
+        "tests/test_testing.py",
+        "tests/test_abort_interrupt.py",
+        "tests/test_formatting.py",
+        "src/click/exceptions.py",
+        "tests/test_formatting.py",
+        "tests/test_abort_interrupt.py",
+        "tests/test_abort_interrupt.py"
+      ],
+      "recall5": 0.0,
+      "recall10": 0.5,
+      "mrr": 0.16666666666666666
+    },
+    {
+      "id": "click-h02",
+      "q": "Why doesn't Click automatically correct mistyped or abbreviated options the way argparse does?",
+      "expected": [
+        "docs/why.md"
+      ],
+      "got": [
+        "docs/why.md",
+        "docs/why.md",
+        "CHANGES.md",
+        "docs/advanced.md",
+        "CHANGES.md"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "click-h03",
+      "q": "How can a group load its subcommands lazily from other modules, and which methods does it need to override?",
+      "expected": [
+        "docs/complex.md"
+      ],
+      "got": [
+        "docs/complex.md",
+        "docs/complex.md",
+        "docs/complex.md",
+        "docs/standalone-apps-nuitka.md",
+        "docs/commands-and-groups.md",
+        "examples/completion/completion.py",
+        "docs/extending-click.md",
+        "docs/complex.md",
+        "src/click/core.py",
+        "docs/complex.md"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "cobra-q002",
+      "q": "What are some of the real-world projects that are known to use Cobra for their command-line interfaces?",
+      "expected": [
+        "site/content/projects_using_cobra.md"
+      ],
+      "got": [
+        "README.md",
+        "site/content/user_guide.md",
+        "site/content/projects_using_cobra.md",
+        "command.go",
+        "site/content/projects_using_cobra.md",
+        "site/content/user_guide.md",
+        "site/content/user_guide.md",
+        "site/content/user_guide.md"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 0.3333333333333333
+    },
+    {
+      "id": "cobra-q003",
+      "q": "What does the default help output look like when you run a command with an unknown flag, and why does it include the usage text?",
+      "expected": [
+        "site/content/user_guide.md"
+      ],
+      "got": [
+        "command.go",
+        "command_test.go",
+        "command_test.go",
+        "command_test.go",
+        "command_test.go",
+        "command.go",
+        "command_test.go"
+      ],
+      "recall5": 0.0,
+      "recall10": 0.0,
+      "mrr": 0.0
+    },
+    {
+      "id": "cobra-q004",
+      "q": "What YAML key does the inherited options section use in Cobra's generated YAML docs?",
+      "expected": [
+        "doc/yaml_docs.go"
+      ],
+      "got": [
+        "doc/yaml_docs.go",
+        "doc/yaml_docs.go",
+        "site/content/docgen/yaml.md",
+        "doc/yaml_docs_test.go",
+        "doc/yaml_docs.go",
+        "site/content/docgen/yaml.md",
+        "doc/yaml_docs.go",
+        "site/content/docgen/yaml.md",
+        "doc/rest_docs.go"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "cobra-q007",
+      "q": "In generated man pages, what text does Cobra use for the DESCRIPTION section when a command has no Long description?",
+      "expected": [
+        "doc/man_docs.go"
+      ],
+      "got": [
+        "site/content/docgen/man.md",
+        "site/content/completions/_index.md",
+        "site/content/docgen/rest.md",
+        "site/content/user_guide.md",
+        "site/content/completions/_index.md",
+        "README.md",
+        "site/content/user_guide.md",
+        "doc/man_docs.go"
+      ],
+      "recall5": 0.0,
+      "recall10": 1.0,
+      "mrr": 0.16666666666666666
+    },
+    {
+      "id": "cobra-q008",
+      "q": "Does Cobra's ValidArgsFunction need me to manually parse the flags and arguments already on the command line, or does it handle that before calling my function?",
+      "expected": [
+        "site/content/completions/_index.md"
+      ],
+      "got": [
+        "args.go",
+        "site/content/user_guide.md",
+        "args_test.go"
+      ],
+      "recall5": 0.0,
+      "recall10": 0.0,
+      "mrr": 0.0
+    },
+    {
+      "id": "cobra-q010",
+      "q": "What environment variable value should users set to turn off active help globally in a Cobra-based program?",
+      "expected": [
+        "active_help.go"
+      ],
+      "got": [
+        "site/content/active_help.md",
+        "site/content/active_help.md",
+        "active_help_test.go",
+        "active_help.go",
+        "site/content/user_guide.md",
+        "bash_completionsV2_test.go",
+        "site/content/active_help.md"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 0.3333333333333333
+    },
+    {
+      "id": "cobra-q011",
+      "q": "How do I make the shell suggest the list of release names for a command's argument at tab-time, instead of hardcoding them ahead of time?",
+      "expected": [
+        "site/content/completions/_index.md"
+      ],
+      "got": [
+        "site/content/completions/_index.md",
+        "site/content/completions/_index.md",
+        "site/content/completions/_index.md"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "cobra-q012",
+      "q": "How do I make Cobra call my own bash function for completions when its built-in completion can't find a match, and which command should I set that option on?",
+      "expected": [
+        "site/content/completions/bash.md"
+      ],
+      "got": [
+        "site/content/completions/bash.md",
+        "site/content/completions/_index.md",
+        "bash_completions.go",
+        "site/content/completions/_index.md",
+        "site/content/completions/_index.md",
+        "site/content/completions/_index.md"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "cobra-q014",
+      "q": "How can I customize the usage output for a command, and what's the tradeoff of using a custom usage template?",
+      "expected": [
+        "site/content/user_guide.md"
+      ],
+      "got": [
+        "site/content/user_guide.md",
+        "command.go",
+        "command_test.go",
+        "command_test.go",
+        "command.go",
+        "command.go",
+        "command.go",
+        "command.go",
+        "command_test.go",
+        "command.go"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "cobra-q015",
+      "q": "How do I detach one or more subcommands from a parent command, and what happens to their parent reference and the cached length values afterward?",
+      "expected": [
+        "command.go"
+      ],
+      "got": [
+        "command.go",
+        "site/content/user_guide.md"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "cobra-q016",
+      "q": "How do I make a root command that requires a subcommand instead of running on its own?",
+      "expected": [
+        "site/content/user_guide.md"
+      ],
+      "got": [
+        "command_test.go",
+        "command_test.go",
+        "command_test.go",
+        "command_test.go",
+        "command_test.go",
+        "command_test.go",
+        "command_test.go",
+        "command.go",
+        "command_test.go"
+      ],
+      "recall5": 0.0,
+      "recall10": 0.0,
+      "mrr": 0.0
+    },
+    {
+      "id": "cobra-q018",
+      "q": "How does the command get suggested when a user types a misspelled or partial subcommand name?",
+      "expected": [
+        "command.go"
+      ],
+      "got": [
+        "command_test.go",
+        "command_test.go",
+        "command_test.go",
+        "command_test.go",
+        "command_test.go"
+      ],
+      "recall5": 0.0,
+      "recall10": 0.0,
+      "mrr": 0.0
+    },
+    {
+      "id": "cobra-q019",
+      "q": "Which third-party library does Cobra's doc package use to convert markdown into man pages?",
+      "expected": [
+        "doc/man_docs.go"
+      ],
+      "got": [
+        "site/content/docgen/md.md",
+        "doc/md_docs.go",
+        "site/content/docgen/man.md",
+        "site/content/docgen/md.md",
+        "doc/man_docs.go",
+        "site/content/docgen/md.md",
+        "doc/md_docs.go",
+        "doc/md_docs.go",
+        "doc/md_docs.go"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 0.25
+    },
+    {
+      "id": "cobra-q020",
+      "q": "How do I generate fish shell completions for my Cobra root command, and how do I control whether the completions include descriptions?",
+      "expected": [
+        "site/content/completions/_index.md"
+      ],
+      "got": [
+        "site/content/completions/_index.md",
+        "site/content/completions/_index.md",
+        "site/content/completions/_index.md",
+        "site/content/user_guide.md",
+        "site/content/completions/_index.md",
+        "site/content/completions/fish.md",
+        "site/content/completions/_index.md",
+        "fish_completions.go",
+        "site/content/completions/_index.md",
+        "site/content/completions/_index.md"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "cobra-q022",
+      "q": "How does the generated bash completion script register a command's aliases, and why does it check the Bash version before doing so?",
+      "expected": [
+        "bash_completions.go"
+      ],
+      "got": [
+        "site/content/completions/_index.md",
+        "site/content/completions/_index.md",
+        "bash_completions.go",
+        "bash_completionsV2.go",
+        "bash_completions.go",
+        "bash_completions.go",
+        "site/content/completions/bash.md"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 0.5
+    },
+    {
+      "id": "cobra-q023",
+      "q": "How do I set the command name shown in the usage output when my Cobra CLI runs as a kubectl plugin, so it displays \"kubectl myplugin\" instead of the binary name?",
+      "expected": [
+        "site/content/user_guide.md"
+      ],
+      "got": [
+        "site/content/user_guide.md",
+        "site/content/completions/bash.md",
+        "site/content/user_guide.md",
+        "site/content/user_guide.md",
+        "command_test.go"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "cobra-q024",
+      "q": "How does Cobra compute the edit distance between strings for command suggestions, and can the comparison ignore case?",
+      "expected": [
+        "cobra.go"
+      ],
+      "got": [
+        "site/content/user_guide.md"
+      ],
+      "recall5": 0.0,
+      "recall10": 0.0,
+      "mrr": 0.0
+    },
+    {
+      "id": "cobra-q026",
+      "q": "How do I generate a man page file for my cobra command, and where does the output go?",
+      "expected": [
+        "site/content/docgen/man.md"
+      ],
+      "got": [
+        "site/content/docgen/man.md",
+        "command_test.go",
+        "site/content/docgen/rest.md",
+        "doc/man_docs.go",
+        "doc/man_docs_test.go",
+        "site/content/user_guide.md",
+        "doc/man_docs.go",
+        "command.go",
+        "doc/cmd_test.go"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "cobra-q027",
+      "q": "How do I generate a bash completion script that supports completion descriptions, and what's the difference between the V1 and V2 bash completion versions?",
+      "expected": [
+        "site/content/completions/_index.md"
+      ],
+      "got": [
+        "site/content/completions/_index.md",
+        "bash_completionsV2.go",
+        "site/content/completions/_index.md",
+        "site/content/completions/_index.md",
+        "site/content/completions/bash.md",
+        "site/content/completions/_index.md",
+        "bash_completions.go",
+        "bash_completions.go",
+        "site/content/completions/_index.md"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "cobra-q028",
+      "q": "How do I control whether my users can turn Active Help on, off, or set a level, and what environment variable do they use to do it?",
+      "expected": [
+        "site/content/active_help.md"
+      ],
+      "got": [
+        "site/content/active_help.md",
+        "site/content/active_help.md",
+        "active_help_test.go",
+        "bash_completionsV2_test.go",
+        "bash_completions_test.go",
+        "active_help_test.go",
+        "powershell_completions_test.go",
+        "active_help.go",
+        "zsh_completions_test.go",
+        "active_help_test.go"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "cobra-q030",
+      "q": "How do I nest one command under another so it becomes a subcommand and picks up the parent's global normalization function?",
+      "expected": [
+        "command.go"
+      ],
+      "got": [
+        "command_test.go",
+        "site/content/user_guide.md",
+        "command_test.go",
+        "command.go",
+        "command_test.go",
+        "command_test.go",
+        "command.go",
+        "command_test.go",
+        "command.go"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 0.3333333333333333
+    },
+    {
+      "id": "cobra-q031",
+      "q": "How do I define the usage line for a command so that it shows optional and mutually exclusive arguments correctly in the help output?",
+      "expected": [
+        "command.go"
+      ],
+      "got": [
+        "command.go",
+        "command_test.go",
+        "command_test.go",
+        "command.go",
+        "command.go",
+        "command.go",
+        "command.go",
+        "command_test.go"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "cobra-q032",
+      "q": "How can I turn off the descriptions that zsh shows next to completion suggestions in a Cobra-generated completion script?",
+      "expected": [
+        "site/content/completions/_index.md"
+      ],
+      "got": [
+        "site/content/completions/_index.md",
+        "site/content/completions/zsh.md",
+        "site/content/completions/_index.md",
+        "zsh_completions.go",
+        "site/content/completions/_index.md",
+        "completions.go"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "cobra-q034",
+      "q": "How can I generate a zsh shell completion script for my Cobra CLI, including command descriptions, and write it to a writer instead of a file?",
+      "expected": [
+        "zsh_completions.go"
+      ],
+      "got": [
+        "site/content/user_guide.md",
+        "site/content/completions/_index.md",
+        "site/content/completions/_index.md",
+        "site/content/completions/zsh.md",
+        "site/content/completions/_index.md",
+        "site/content/completions/zsh.md",
+        "site/content/completions/zsh.md",
+        "zsh_completions.go",
+        "zsh_completions.go",
+        "site/content/completions/zsh.md"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 0.25
+    },
+    {
+      "id": "cobra-q035",
+      "q": "How does the generator decide which commands and flags end up in the \"see also\" section, and which flags go under options versus inherited options?",
+      "expected": [
+        "doc/yaml_docs.go"
+      ],
+      "got": [
+        "command_test.go",
+        "command.go",
+        "command_test.go",
+        "command_test.go",
+        "command_test.go",
+        "doc/rest_docs.go",
+        "command_test.go",
+        "command_test.go",
+        "command_test.go"
+      ],
+      "recall5": 0.0,
+      "recall10": 0.0,
+      "mrr": 0.0
+    },
+    {
+      "id": "cobra-q036",
+      "q": "How do I generate ReStructuredText documentation for a cobra command, and where does the output file end up?",
+      "expected": [
+        "site/content/docgen/rest.md"
+      ],
+      "got": [
+        "site/content/docgen/rest.md",
+        "site/content/docgen/rest.md",
+        "site/content/docgen/rest.md",
+        "site/content/docgen/rest.md",
+        "doc/rest_docs.go",
+        "doc/rest_docs_test.go",
+        "site/content/user_guide.md",
+        "site/content/docgen/yaml.md"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "cobra-q038",
+      "q": "How does the completer block variable get named when a program name contains `-` or `:` characters, so I can reference it from a PowerShell alias?",
+      "expected": [
+        "site/content/completions/_index.md"
+      ],
+      "got": [
+        "site/content/completions/_index.md",
+        "powershell_completions.go",
+        "powershell_completions.go"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "cobra-q039",
+      "q": "How can I generate reStructuredText documentation for just one command rather than the whole command tree?",
+      "expected": [
+        "site/content/docgen/rest.md"
+      ],
+      "got": [
+        "site/content/docgen/rest.md",
+        "site/content/docgen/rest.md",
+        "site/content/docgen/rest.md",
+        "site/content/docgen/rest.md",
+        "site/content/user_guide.md",
+        "doc/rest_docs.go",
+        "doc/man_docs.go",
+        "site/content/docgen/md.md"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "cobra-q040",
+      "q": "What string does Cobra produce when describing a shell completion directive that has no flags set, and what happens with an out-of-range directive value?",
+      "expected": [
+        "completions.go"
+      ],
+      "got": [
+        "completions_test.go",
+        "site/content/completions/_index.md",
+        "shell_completions.go"
+      ],
+      "recall5": 0.0,
+      "recall10": 0.0,
+      "mrr": 0.0
+    },
+    {
+      "id": "cobra-h01",
+      "q": "How does the hidden completion request command connect to the script generated by the V2 bash completion?",
+      "expected": [
+        "completions.go",
+        "bash_completionsV2.go"
+      ],
+      "got": [
+        "bash_completionsV2.go",
+        "bash_completions_test.go",
+        "site/content/completions/_index.md",
+        "site/content/completions/_index.md",
+        "completions_test.go",
+        "site/content/completions/_index.md"
+      ],
+      "recall5": 0.5,
+      "recall10": 0.5,
+      "mrr": 1.0
+    },
+    {
+      "id": "cobra-h02",
+      "q": "In what order do PersistentPreRun, PreRun, Run and the post-run hooks execute, and are a parent's persistent hooks inherited by children?",
+      "expected": [
+        "site/content/user_guide.md"
+      ],
+      "got": [
+        "site/content/user_guide.md",
+        "site/content/user_guide.md",
+        "command_test.go",
+        "command_test.go",
+        "command_test.go",
+        "command_test.go",
+        "command_test.go",
+        "command_test.go"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "cobra-h03",
+      "q": "Why does Cobra recommend depending on a release rather than tracking the master branch?",
+      "expected": [
+        "CONDUCT.md"
+      ],
+      "got": [
+        "CONDUCT.md",
+        "CONDUCT.md",
+        "CONDUCT.md",
+        "SECURITY.md",
+        "SECURITY.md",
+        "CONDUCT.md",
+        "SECURITY.md"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "commander.js-q002",
+      "q": "How do I access parsed option values in Commander 7 now that they're no longer stored as properties on the command object, and what changed for action handler parameters?",
+      "expected": [
+        "CHANGELOG.md"
+      ],
+      "got": [
+        "docs/deprecated.md",
+        "CHANGELOG.md",
+        "lib/command.js",
+        "CHANGELOG.md",
+        "Readme.md",
+        "lib/command.js",
+        "examples/custom-command-class.js",
+        "lib/command.js"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 0.5
+    },
+    {
+      "id": "commander.js-q003",
+      "q": "How do I access the value of a multi-word option like `--template-engine` in my code?",
+      "expected": [
+        "Readme.md"
+      ],
+      "got": [
+        "lib/help.js",
+        "examples/options-variadic.js",
+        "lib/command.js",
+        "Readme.md",
+        "lib/help.js",
+        "Readme.md",
+        "Readme_zh-CN.md"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 0.25
+    },
+    {
+      "id": "commander.js-q004",
+      "q": "What are the alternatives for avoiding parsing ambiguity when an option takes a varying number of option-arguments?",
+      "expected": [
+        "docs/options-in-depth.md"
+      ],
+      "got": [
+        "docs/options-in-depth.md",
+        "docs/options-in-depth.md",
+        "docs/options-in-depth.md",
+        "lib/command.js",
+        "docs/options-in-depth.md",
+        "docs/options-in-depth.md",
+        "docs/options-in-depth.md",
+        "lib/command.js",
+        "Readme.md"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "commander.js-q007",
+      "q": "How can I add extra text, like an example call, to the output of the built-in help?",
+      "expected": [
+        "Readme.md"
+      ],
+      "got": [
+        "examples/custom-help-text.js",
+        "Readme.md",
+        "examples/custom-help-text.js",
+        "lib/command.js",
+        "examples/options-extra.js",
+        "examples/arguments-extra.js",
+        "docs/deprecated.md",
+        "docs/deprecated.md",
+        "lib/help.js",
+        "lib/command.js"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 0.5
+    },
+    {
+      "id": "commander.js-q008",
+      "q": "How does the library know that a flag like `--no-color` is a negated option?",
+      "expected": [
+        "lib/option.js"
+      ],
+      "got": [
+        "tests/options.conflicts.test.js",
+        "tests/options.conflicts.test.js",
+        "tests/options.conflicts.test.js",
+        "tests/options.default.test.js",
+        "tests/useColor.test.js",
+        "tests/options.default.test.js"
+      ],
+      "recall5": 0.0,
+      "recall10": 0.0,
+      "mrr": 0.0
+    },
+    {
+      "id": "commander.js-q010",
+      "q": "How do I switch from the default import of the global command object to a named import when upgrading?",
+      "expected": [
+        "CHANGELOG.md"
+      ],
+      "got": [
+        "CHANGELOG.md",
+        "docs/deprecated.md",
+        "CHANGELOG.md",
+        "CHANGELOG.md",
+        "CHANGELOG.md",
+        "examples/global-options-added.js",
+        "CHANGELOG.md",
+        "docs/deprecated.md",
+        "docs/deprecated.md",
+        "examples/global-options-added.js"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "commander.js-q011",
+      "q": "What happens to other options when I pass a flag like --quiet or --cheese, and how do I set that up so one option automatically sets another?",
+      "expected": [
+        "examples/options-implies.js"
+      ],
+      "got": [
+        "examples/options-boolean-or-value.js",
+        "examples/options-implies.js",
+        "lib/option.js",
+        "lib/command.js",
+        "Readme_zh-CN.md",
+        "tests/options.required.test.js",
+        "tests/options.registerClash.test.js",
+        "Readme.md"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 0.5
+    },
+    {
+      "id": "commander.js-q012",
+      "q": "How can I change the color or prefix of error messages printed by the CLI?",
+      "expected": [
+        "examples/configure-output.js"
+      ],
+      "got": [
+        "examples/configure-output.js",
+        "tests/useColor.test.js",
+        "tests/useColor.test.js",
+        "tests/options.conflicts.test.js",
+        "tests/help.style.test.js"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "commander.js-q014",
+      "q": "How do I get the help text for a command, and what happens to color codes in it when output doesn't support colors?",
+      "expected": [
+        "lib/command.js"
+      ],
+      "got": [
+        "docs/deprecated.md",
+        "lib/command.js",
+        "docs/zh-CN/\u4e0d\u518d\u63a8\u8350\u4f7f\u7528\u7684\u529f\u80fd.md",
+        "examples/configure-output.js",
+        "docs/help-in-depth.md",
+        "Readme.md",
+        "lib/command.js",
+        "tests/useColor.test.js"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 0.5
+    },
+    {
+      "id": "commander.js-q018",
+      "q": "How can I run my own code at specific points in a command's lifecycle, such as before or after its action handler, and can those callbacks be async?",
+      "expected": [
+        "Readme.md"
+      ],
+      "got": [
+        "Readme.md",
+        "examples/hook.js",
+        "Readme.md",
+        "tests/command.hook.test.js",
+        "tests/command.positionalOptions.test.js",
+        "tests/command.hook.test.js",
+        "lib/command.js",
+        "docs/parsing-and-hooks.md",
+        "tests/command.hook.test.js"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "commander.js-q019",
+      "q": "Does Commander now bump the Node inspector port when `--inspect-wait` is used to launch an executable subcommand?",
+      "expected": [
+        "CHANGELOG.md"
+      ],
+      "got": [
+        "tests/command.executableSubcommand.inspect.test.js",
+        "Readme.md",
+        "tests/command.executableSubcommand.lookup.test.js",
+        "tests/command.executableSubcommand.test.js",
+        "CHANGELOG.md",
+        "tests/command.executableSubcommand.inspect.test.js",
+        "Readme_zh-CN.md"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 0.2
+    },
+    {
+      "id": "commander.js-q022",
+      "q": "What changed in version 2.11.0 regarding signals sent to subcommands?",
+      "expected": [
+        "CHANGELOG.md"
+      ],
+      "got": [
+        "CHANGELOG.md",
+        "CHANGELOG.md",
+        "CHANGELOG.md",
+        "CHANGELOG.md",
+        "CHANGELOG.md",
+        "CHANGELOG.md",
+        "CHANGELOG.md",
+        "CHANGELOG.md",
+        "CHANGELOG.md"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "commander.js-q023",
+      "q": "How does Commander save and restore a command's option values and name between repeated calls to parse()?",
+      "expected": [
+        "lib/command.js"
+      ],
+      "got": [
+        "lib/command.js",
+        "docs/deprecated.md",
+        "Readme.md",
+        "lib/command.js",
+        "CHANGELOG.md"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "commander.js-q024",
+      "q": "What events can I hook into during command parsing, and what arguments does each hook callback receive?",
+      "expected": [
+        "Readme.md"
+      ],
+      "got": [
+        "docs/parsing-and-hooks.md",
+        "Readme.md",
+        "lib/command.js",
+        "lib/command.js",
+        "Readme.md",
+        "Readme.md",
+        "examples/hook.js",
+        "lib/command.js",
+        "examples/hook.js"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 0.5
+    },
+    {
+      "id": "commander.js-q026",
+      "q": "How does the program decide whether to automatically add a help subcommand, and when is it skipped?",
+      "expected": [
+        "lib/command.js"
+      ],
+      "got": [
+        "CHANGELOG.md",
+        "tests/command.addHelpText.test.js",
+        "Readme.md",
+        "tests/command.helpCommand.test.js",
+        "docs/deprecated.md",
+        "tests/command.executableSubcommand.test.js",
+        "tests/command.helpCommand.test.js",
+        "examples/custom-help-text.js",
+        "tests/command.helpCommand.test.js",
+        "CHANGELOG.md"
+      ],
+      "recall5": 0.0,
+      "recall10": 0.0,
+      "mrr": 0.0
+    },
+    {
+      "id": "commander.js-q027",
+      "q": "What default value does the cheese option fall back to when no `--cheese` flag is passed on the command line?",
+      "expected": [
+        "examples/options-defaults.js"
+      ],
+      "got": [
+        "examples/options-defaults.js",
+        "Readme.md",
+        "tests/options.required.test.js",
+        "Readme_zh-CN.md",
+        "tests/options.optional.test.js",
+        "examples/options-implies.js",
+        "examples/options-boolean-or-value.js",
+        "tests/options.optional.test.js",
+        "Readme.md"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "commander.js-q030",
+      "q": "What should I pass as the exit code, error id, and message when I need to throw an error that tells the CLI to exit with a specific status code?",
+      "expected": [
+        "lib/error.js"
+      ],
+      "got": [
+        "lib/command.js",
+        "typings/index.d.ts",
+        "lib/error.js",
+        "tests/command.exitOverride.test.js",
+        "tests/command.exitOverride.test.js"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 0.3333333333333333
+    },
+    {
+      "id": "commander.js-q031",
+      "q": "Why does a bare `--inspect` flag come out as `--inspect=127.0.0.1:9230` after the args are processed?",
+      "expected": [
+        "lib/command.js"
+      ],
+      "got": [],
+      "recall5": 0.0,
+      "recall10": 0.0,
+      "mrr": 0.0
+    },
+    {
+      "id": "commander.js-q034",
+      "q": "Which Node.js versions were dropped or added in the 2.16.0 release?",
+      "expected": [
+        "CHANGELOG.md"
+      ],
+      "got": [
+        "CHANGELOG.md",
+        "CHANGELOG.md",
+        "CHANGELOG.md"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "commander.js-q035",
+      "q": "How can I customize the flags and description that the version option uses, instead of the default `-V` and `--version`?",
+      "expected": [
+        "Readme.md"
+      ],
+      "got": [
+        "Readme.md",
+        "lib/command.js",
+        "tests/options.version.test.js",
+        "tests/options.version.test.js",
+        "lib/command.js",
+        "lib/command.js",
+        "tests/options.version.test.js",
+        "tests/options.version.test.js",
+        "docs/deprecated.md",
+        "Readme_zh-CN.md"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "commander.js-q036",
+      "q": "How does Commander collect a variadic argument's values and run them through a custom parser?",
+      "expected": [
+        "lib/command.js"
+      ],
+      "got": [
+        "Readme.md",
+        "examples/arguments-custom-processing.js",
+        "tests/argument.custom-processing.test.js",
+        "tests/argument.variadic.test.js",
+        "tests/options.variadic.test.js",
+        "tests/args.variadic.test.js",
+        "tests/argument.variadic.test.js",
+        "tests/argument.variadic.test.js",
+        "tests/options.variadic.test.js"
+      ],
+      "recall5": 0.0,
+      "recall10": 0.0,
+      "mrr": 0.0
+    },
+    {
+      "id": "commander.js-q038",
+      "q": "What happens when a user runs `cook -i scrambled` with an optional option-argument and a command-argument, and how can they make `scrambled` be treated as the technique instead?",
+      "expected": [
+        "docs/options-in-depth.md"
+      ],
+      "got": [
+        "docs/options-in-depth.md",
+        "docs/options-in-depth.md",
+        "docs/options-in-depth.md",
+        "docs/options-in-depth.md",
+        "docs/zh-CN/\u53ef\u53d8\u53c2\u6570\u7684\u9009\u9879.md",
+        "docs/zh-CN/\u53ef\u53d8\u53c2\u6570\u7684\u9009\u9879.md",
+        "docs/zh-CN/\u53ef\u53d8\u53c2\u6570\u7684\u9009\u9879.md"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "commander.js-q039",
+      "q": "How can I get a subcommand's own options merged with the options from its parent commands?",
+      "expected": [
+        "Readme.md"
+      ],
+      "got": [
+        "CHANGELOG.md",
+        "Readme.md",
+        "Readme.md",
+        "CHANGELOG.md"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 0.5
+    },
+    {
+      "id": "commander.js-h01",
+      "q": "When an option can come from the command line, an environment variable, or a default, how can I find out where its final value came from?",
+      "expected": [
+        "Readme.md",
+        "lib/command.js"
+      ],
+      "got": [
+        "lib/command.js",
+        "tests/options.getset.test.js",
+        "lib/command.js",
+        "lib/command.js",
+        "lib/command.js",
+        "docs/deprecated.md",
+        "lib/command.js",
+        "lib/help.js"
+      ],
+      "recall5": 0.5,
+      "recall10": 0.5,
+      "mrr": 1.0
+    },
+    {
+      "id": "commander.js-h02",
+      "q": "How does Commander find and launch a stand-alone executable subcommand?",
+      "expected": [
+        "Readme.md",
+        "lib/command.js"
+      ],
+      "got": [
+        "Readme.md",
+        "Readme.md",
+        "Readme.md",
+        "tests/command.executableSubcommand.test.js",
+        "Readme.md",
+        "lib/command.js",
+        "tests/command.positionalOptions.test.js",
+        "lib/command.js"
+      ],
+      "recall5": 1.0,
+      "recall10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "id": "commander.js-h03",
+      "q": "How does Commander suggest a similar command or option name after a typo, and how do I turn that off?",
+      "expected": [
+        "lib/suggestSimilar.js",
+        "Readme.md"
+      ],
+      "got": [
+        "docs/deprecated.md",
+        "docs/deprecated.md",
+        "Readme.md",
+        "lib/command.js",
+        "Readme_zh-CN.md"
+      ],
+      "recall5": 0.5,
+      "recall10": 0.5,
+      "mrr": 0.5
+    }
+  ]
+}
