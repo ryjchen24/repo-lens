@@ -27,3 +27,11 @@ def answer(question, repo_ids, cfg=None, conn=None):
                                                messages=_messages(question, sr.chunks))
     text = r.content[0].text
     return Answer(text, sr.chunks, verify(text, sr.chunks), sr.top_score)
+
+def stream_answer(question, repo_ids, cfg=None, conn=None):
+    cfg, conn = cfg or load_config(), conn or connect()
+    sr = search(conn, question, repo_ids, cfg)
+    with anthropic.Anthropic().messages.stream(model=cfg.llm_big, max_tokens=900, system=SYSTEM,
+                                               messages=_messages(question, sr.chunks)) as s:
+        for piece in s.text_stream:
+            yield piece
