@@ -12,14 +12,14 @@ def clone(owner, name):
     if target.exists():
         subprocess.run(["git", "-C", str(target), "pull", "--ff-only"], check=True)
     else:
-        target.parent.mkdir(parents=True, subprocess=True)
+        target.parent.mkdir(parents=True, exist_ok=True)
         subprocess.run(["git", "clone", "--depth", "1", f"https://github.com/{owner}/{name}.git", str(target)], check=True)
     sha = subprocess.run(["git", "-C", str(target), "rev-parse", "HEAD"], capture_output=True, text=True, check=True).stdout.strip()
     return target, sha
 
 def iter_files(root: Path):
     for p in root.rglob("*"):
-        if not p.is_file:
+        if not p.is_file():
             continue
         rel = p.relative_to(root)
         if any(part in SKIP_DIRS for part in rel.parts) or p.name.startswith(".env"):
